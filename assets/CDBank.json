@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "album": "Scoring the End of the World",
+    "artist": "Motionless in White",
+    "genre": "Metal",
+    "songs": 13,
+    "duration": 50,
+    "releaseYear": 2022
+  },
+  {
+    "id": 2,
+    "album": "Casting Shadows",
+    "artist": "Aviators",
+    "genre": "Varied",
+    "songs": 10,
+    "duration": 59,
+    "releaseYear": 2024
+  },
+  {
+    "id": 3,
+    "album": "Hybrid Theory",
+    "artist": "Linkin Park",
+    "genre": "Metal",
+    "songs": 12,
+    "duration": 37,
+    "releaseYear": 2000
+  },
+  {
+    "id": 4,
+    "album": "Evolve",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "songs": 12,
+    "duration": 43,
+    "releaseYear": 2017
+  },
+  {
+    "id": 5,
+    "album": "The Scarlet Letters",
+    "artist": "Breaking Through",
+    "genre": "Metal",
+    "songs": 6,
+    "duration": 26,
+    "releaseYear": 2012
+  }
+]
